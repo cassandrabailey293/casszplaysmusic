@@ -4,6 +4,7 @@ import About from './components/About'
 import Gallery from './components/Gallery'
 import Contact from './components/Contact'
 import SocialLinks from './components/SocialLinks'
+import Support from './components/Support'
 import heroImage from './assets/cassz_sittingwithguitar.jpg'
 
 function App() {
@@ -37,6 +38,13 @@ function App() {
       <section id="gallery" className="section">
         <Gallery />
       </section>
+
+      {/* Support */}
+      <div id="support" className="section-full">
+        <div className="section-inner">
+          <Support />
+        </div>
+      </div>
 
       {/* Contact */}
       <div id="contact" className="section-full">

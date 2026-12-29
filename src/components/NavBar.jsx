@@ -13,6 +13,7 @@ const sections = [
   { label: 'About', id: 'about' },
   { label: 'Social', id: 'social' },
   { label: 'Gallery', id: 'gallery' },
+  { label: 'Support', id: 'support' },
   { label: 'Contact', id: 'contact' },
 ];
 
